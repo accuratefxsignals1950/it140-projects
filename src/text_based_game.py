@@ -1,12 +1,15 @@
 """Project Two starter for the student's text-based adventure game."""
 
-# TODO: Add the full-name comment required by Project Two directions.
-
+# Student Name:Carl Brock
 
 def show_instructions():
-    """Display the game objective and available commands."""
-    # TODO: Print instructions that match your game and commands.
-    pass
+def show_instructions():
+    print("THE LAST SIGNAL")
+    print("You are trapped aboard an abandoned research station.")
+    print("Collect all 6 items before entering the Command Center.")
+    print("Beware of The Warden!")
+    print("Move commands: go north, go south, go east, go west")
+    print("To collect an item, type: get item name")
 
 
 def show_status(current_room, inventory, rooms):
