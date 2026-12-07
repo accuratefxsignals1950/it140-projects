@@ -1,7 +1,6 @@
 """Project Two starter for the student's text-based adventure game."""
 
-# TODO: Add the full-name comment required by Project Two directions.
-
+# Student Name: Carl Brock
 
 def show_instructions():
     """Display the game objective and available commands."""
